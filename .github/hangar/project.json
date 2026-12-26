@@ -1,0 +1,26 @@
+{
+  "name": "RexRankMenu",
+  "repo": "rexsystems/RexRankMenu",
+  "description": "Buy the next group on a LuckPerms track from a menu",
+  "category": "misc",
+  "keywords": [
+    "ranks",
+    "rankup",
+    "luckperms",
+    "menu"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
